@@ -150,6 +150,17 @@ services:
       - e-commerce-network
     restart: unless-stopped
 
+  ordering:
+    build:
+      context: ./services/ordering
+      dockerfile: Dockerfile
+    container_name: ordering
+    ports:
+      - "9003:9003"
+    networks:
+      - e-commerce-network
+    restart: unless-stopped
+
 volumes:
   kafka-data:
     driver: local

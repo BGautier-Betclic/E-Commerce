@@ -104,10 +104,18 @@ http:
         servers:
           - url: "http://cataloging:9002"
 
+    # Ordering: Choose one option below
+    # Option 1: Running on host machine
+    # ordering:
+    #   loadBalancer:
+    #     servers:
+    #       - url: "http://192.168.1.42:9003"
+
+    # Option 2: Running in Docker container (current setup)
     ordering:
       loadBalancer:
         servers:
-          - url: "http://192.168.1.42:9003"
+          - url: "http://ordering:9003"
 
     paying:
       loadBalancer:
