@@ -55,7 +55,7 @@ E-Commerce microservices platform developed for the **5th Vibe Coding session at
 
 #### Go (Backend Services)
 
-- **Go 1.22+** - Use latest stable version
+- **Go 1.24+** - Use latest stable version
 - **Module naming** - `github.com/sfeir/ecommerce/<service>` (or local module path)
 - **gofmt** - Standard Go formatting (enforced)
 - **Project layout** - Flat structure for simple services
