@@ -4,7 +4,7 @@
 
 - [x] 1.1 Initialize Go module (`go mod init`)
 - [x] 1.2 Add dependencies (Echo, UUID, CORS)
-- [ ] 1.3 Create project structure
+- [x] 1.3 Create project structure
 
 ## 2. Core Implementation
 
