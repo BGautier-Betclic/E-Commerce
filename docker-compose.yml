@@ -161,6 +161,28 @@ services:
       - e-commerce-network
     restart: unless-stopped
 
+  paying:
+    build:
+      context: ./services/paying
+      dockerfile: Dockerfile
+    container_name: paying
+    ports:
+      - "9004:9004"
+    networks:
+      - e-commerce-network
+    restart: unless-stopped
+
+  shipping:
+    build:
+      context: ./services/shipping
+      dockerfile: Dockerfile
+    container_name: shipping
+    ports:
+      - "9005:9005"
+    networks:
+      - e-commerce-network
+    restart: unless-stopped
+
 volumes:
   kafka-data:
     driver: local

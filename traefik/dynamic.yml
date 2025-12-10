@@ -117,12 +117,28 @@ http:
         servers:
           - url: "http://ordering:9003"
 
+    # Paying: Choose one option below
+    # Option 1: Running on host machine
+    # paying:
+    #   loadBalancer:
+    #     servers:
+    #       - url: "http://192.168.1.42:9004"
+
+    # Option 2: Running in Docker container (current setup)
     paying:
       loadBalancer:
         servers:
-          - url: "http://192.168.1.42:9004"
+          - url: "http://paying:9004"
 
+    # Shipping: Choose one option below
+    # Option 1: Running on host machine
+    # shipping:
+    #   loadBalancer:
+    #     servers:
+    #       - url: "http://192.168.1.42:9005"
+
+    # Option 2: Running in Docker container (current setup)
     shipping:
       loadBalancer:
         servers:
-          - url: "http://192.168.1.42:9005"
+          - url: "http://shipping:9005"
