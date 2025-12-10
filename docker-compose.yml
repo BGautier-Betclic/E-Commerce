@@ -127,6 +127,18 @@ services:
       - e-commerce-network
     restart: unless-stopped
 
+  # --- Microservices (Go) ---
+  cataloging:
+    build:
+      context: ./services/cataloging
+      dockerfile: Dockerfile
+    container_name: cataloging
+    ports:
+      - "9002:9002"
+    networks:
+      - e-commerce-network
+    restart: unless-stopped
+
 volumes:
   kafka-data:
     driver: local

@@ -83,10 +83,18 @@ http:
         servers:
           - url: "http://192.168.1.42:9001"
 
+    # Cataloging: Choose one option below
+    # Option 1: Running on host machine
+    # cataloging:
+    #   loadBalancer:
+    #     servers:
+    #       - url: "http://192.168.1.42:9002"
+
+    # Option 2: Running in Docker container (current setup)
     cataloging:
       loadBalancer:
         servers:
-          - url: "http://192.168.1.42:9002"
+          - url: "http://cataloging:9002"
 
     ordering:
       loadBalancer:
