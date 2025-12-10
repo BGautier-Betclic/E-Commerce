@@ -94,7 +94,7 @@ func (h *Handler) UpdateOrderStatus(c echo.Context) error {
 	if !IsValidStatus(input.Status) {
 		return c.JSON(http.StatusBadRequest, map[string]string{
 			"error":         "Invalid status",
-			"validStatuses": "CREATED, PAID, PREPARING, SHIPPED, DELIVERED, CANCELLED",
+			"validStatuses": "CREATED, ORDERED, PAID, PREPARING, SHIPPED, DELIVERED, CANCELLED",
 		})
 	}
 

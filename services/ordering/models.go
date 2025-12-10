@@ -34,6 +34,7 @@ type Order struct {
 // Valid order statuses
 const (
 	StatusCreated    = "CREATED"
+	StatusOrdered    = "ORDERED"
 	StatusPaid       = "PAID"
 	StatusPreparing  = "PREPARING"
 	StatusShipped    = "SHIPPED"
@@ -43,7 +44,7 @@ const (
 
 // ValidStatuses returns all valid status values
 func ValidStatuses() []string {
-	return []string{StatusCreated, StatusPaid, StatusPreparing, StatusShipped, StatusDelivered, StatusCancelled}
+	return []string{StatusCreated, StatusOrdered, StatusPaid, StatusPreparing, StatusShipped, StatusDelivered, StatusCancelled}
 }
 
 // IsValidStatus checks if a status is valid
