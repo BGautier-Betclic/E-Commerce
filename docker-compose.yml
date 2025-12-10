@@ -128,6 +128,17 @@ services:
     restart: unless-stopped
 
   # --- Microservices (Go) ---
+  profiling:
+    build:
+      context: ./services/profiling
+      dockerfile: Dockerfile
+    container_name: profiling
+    ports:
+      - "9001:9001"
+    networks:
+      - e-commerce-network
+    restart: unless-stopped
+
   cataloging:
     build:
       context: ./services/cataloging

@@ -78,10 +78,18 @@ http:
     #     servers:
     #       - url: "http://back-office:3000"
 
+    # Profiling: Choose one option below
+    # Option 1: Running on host machine
+    # profiling:
+    #   loadBalancer:
+    #     servers:
+    #       - url: "http://192.168.1.42:9001"
+
+    # Option 2: Running in Docker container (current setup)
     profiling:
       loadBalancer:
         servers:
-          - url: "http://192.168.1.42:9001"
+          - url: "http://profiling:9001"
 
     # Cataloging: Choose one option below
     # Option 1: Running on host machine
